@@ -62,7 +62,7 @@ ZCode 的 MCP 配置在 **`~/.zcode/cli/config.json`** → `mcp` → `servers`�
     "LLM_STEP_BASE_URL": "http://100.126.132.112:10086/v1",
     "LLM_STEP_MODEL": "nemotron-3.5-super-vl",
     "LOCAL_GATEWAY_API_KEY": "local-gateway-keyless",
-    "YYC3_USAGE_FILE": "/Users/<你>/YYC-Cube/personal/YYC3-AI-FAmily-Agent/data/metrics-usage.json"
+    "YYC3_USAGE_FILE": "/Users/<你>/YYC-Cube/apps/ai/YYC3-AI-FAmily-Agent/data/metrics-usage.json"
   }
 }
 ```
@@ -89,7 +89,7 @@ echo '{"serverInfo":{"name":"demo","version":"1.0.0"},"tools":[],"manifestEntrie
 ## 1.5 仓内开发形态（真身区）
 
 ```bash
-cd ~/YYC-Cube/personal/YYC3-AI-FAmily-Agent
+cd ~/YYC-Cube/apps/ai/YYC3-AI-FAmily-Agent
 pnpm start            # 常驻（含学习闭环/九层态势环/本地网关缺省接线）
 pnpm start --selftest # 一分钟自检（45 技能装载 · A2A 委托采样）
 pnpm regression       # 全量门禁（364+ 例 · 变更后必跑）

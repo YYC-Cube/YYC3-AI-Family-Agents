@@ -21,7 +21,7 @@
         "LLM_STEP_MODEL": "nemotron-3.5-super-vl",
         "LOCAL_GATEWAY_API_KEY": "local-gateway-keyless",  // /v1 免 key；正式 key 走网关 apiKeys 签发
         // —— 计量持久化（观察窗判据量具 · 路径建议绝对）——
-        "YYC3_USAGE_FILE": "/Users/<你>/YYC-Cube/personal/YYC3-AI-FAmily-Agent/data/metrics-usage.json"
+        "YYC3_USAGE_FILE": "/Users/<你>/YYC-Cube/apps/ai/YYC3-AI-FAmily-Agent/data/metrics-usage.json"
       }
     }
   }
@@ -50,7 +50,7 @@ host（ZCode / Claude）拉起 npx yyc3-family-server
 ```bash
 # host 日志应见：YYC³ 家族服务已就绪（MCP stdio · 技能 N · /metrics …）
 # 调用任一工具后：
-cat /Users/<你>/YYC-Cube/personal/YYC3-AI-FAmily-Agent/data/metrics-usage.json
+cat /Users/<你>/YYC-Cube/apps/ai/YYC3-AI-FAmily-Agent/data/metrics-usage.json
 # → totals.calls 递增 · buckets 按 skill_id/scenario 分桶（11-14 观察窗判据的量具）
 ```
 

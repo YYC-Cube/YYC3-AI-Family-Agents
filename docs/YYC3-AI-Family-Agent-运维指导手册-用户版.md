@@ -47,7 +47,7 @@ scope: 适用 @yyc3/ai-family-agent v2.58.0+ · 配套《接入与运维指南-�
 
 ```bash
 npm i -g @yyc3/ai-family-agent@latest    # 全局安装
-node ~/YYC-Cube/personal/YYC3-AI-FAmily-Agent/scripts/install-family-mcp.mjs --global-bin
+node ~/YYC-Cube/apps/ai/YYC3-AI-FAmily-Agent/scripts/install-family-mcp.mjs --global-bin
 ```
 
 脚本自动完成：注入 ZCode + Claude Desktop 配置（**改写前自动备份**）→ 拉起服务握手验证 → 报告「握手验证通过：yyc3-family@… · tools/list 45 工具」。
@@ -68,7 +68,7 @@ node ~/YYC-Cube/personal/YYC3-AI-FAmily-Agent/scripts/install-family-mcp.mjs --g
     "LLM_STEP_BASE_URL": "http://100.126.132.112:10086/v1",
     "LLM_STEP_MODEL": "nemotron-3.5-super-vl",
     "LOCAL_GATEWAY_API_KEY": "local-gateway-keyless",
-    "YYC3_USAGE_FILE": "/Users/<你>/YYC-Cube/personal/YYC3-AI-FAmily-Agent/data/metrics-usage.json"
+    "YYC3_USAGE_FILE": "/Users/<你>/YYC-Cube/apps/ai/YYC3-AI-FAmily-Agent/data/metrics-usage.json"
   }
 }
 ```
@@ -81,7 +81,7 @@ node ~/YYC-Cube/personal/YYC3-AI-FAmily-Agent/scripts/install-family-mcp.mjs --g
 - 计量落点确认：
 
 ```bash
-cat /Users/<你>/YYC-Cube/personal/YYC3-AI-FAmily-Agent/data/metrics-usage.json
+cat /Users/<你>/YYC-Cube/apps/ai/YYC3-AI-FAmily-Agent/data/metrics-usage.json
 # → totals.calls 随使用递增
 ```
 
